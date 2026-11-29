@@ -30,6 +30,7 @@ I'm building it step by step while learning web development. Each stage adds one
 - Login page (`index.html`): the form does not authenticate
 - Dashboard (`dashboard.html`): the numbers are hard-coded
 - Projects (`projects.html`): projects with task progress, hard-coded
+- Tasks (`tasks.html`): placeholder page
 
 ## Getting started
 
@@ -56,6 +57,7 @@ public/
   clients.html       Clients page
   clients.js         Clients logic: render, add, delete, persist
   projects.html      Projects (layout, static data)
+  tasks.html         Tasks (placeholder)
   style.css          Shared styles
 docs/                Screenshots for this README
 ```
@@ -64,7 +66,7 @@ docs/                Screenshots for this README
 
 - [x] Node.js + Express server
 - [x] Projects page (layout)
-- [ ] Tasks page (the menu link is a placeholder for now)
+- [ ] Tasks page with real tasks (placeholder for now)
 - [ ] Edit a client
 - [ ] Search and filter by status
 - [ ] Dashboard counters calculated from real data
