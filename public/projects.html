@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Projects</title>
+</head>
+<body>
+<header>
+    <h1>MiniCRM</h1>
+    <nav>
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="clients.html">Clients</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li><a href="tasks.html">Tasks</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section>
+        <h3>Active</h3>
+        <ul class="project-list">
+            <li>
+                <details>
+                    <summary>
+                    <span>CRM Integration</span>
+                    <span>Anna Lee до 20.11</span>
+                    <progress value="2" max="3" aria-label="CRM Integration: 2 of 3 tasks">2/3</progress>
+                </summary>
+                <ul>
+                    <li>Create a CRM</li>
+                    <li>Connect the CRM</li>
+                    <li>Send the result</li>
+                </ul>
+                </details>
+                <details>
+                    <summary>
+                        <span>Website Redesign</span>
+                        <span>Kira до 11.11</span>
+                        <progress value="5" max="5" aria-label="Website Redesign: 5 of 5 tasks">5/5</progress>
+                    </summary>
+                    <ul>
+                        <li>Redesign Button</li>
+                        <li>Create a new section with food</li>
+                        <li>Review CSS</li>
+                        <li>Check if all works</li>
+                        <li>Send the result</li>
+                    </ul>
+                </details>
+            </li>
+        </ul>
+    </section>
+    <details>
+        <summary>Completed (1)</summary>
+        <ul class="project-list">Online Store</ul>
+    </details>
+</main>
+<footer>
+    <p>© 2026 MiniCRM</p>
+</footer>
+<script src="clients.js"></script>
+</body>
+</html>

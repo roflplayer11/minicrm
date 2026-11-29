@@ -93,3 +93,7 @@ nav a[aria-current='page'] {
     font-weight: bold;
     color: white;
 }
+
+.project-list {
+    list-style: none;
+}
