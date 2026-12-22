@@ -3,22 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
-    <title>MiniCRM</title>
+    <title>Sign in · MiniCRM</title>
 </head>
-<body>
-    <h1>MiniCRM</h1>
-    <p>Sign in to your account</p>
-    <form action="">
-    <label for="email">Your email</label>
-    <input type="email" id="email" name="email" required autocomplete="email" placeholder="example@gmail.com">
-    <label for="password">Your password</label>
-    <input type="password" id="password" name="password" required>
-    <button type="submit">Login</button>
-    <input type="checkbox" name="remember" id="remember">
-    <label for="remember">Remember me</label>
-    <a href="#">Forgot password?</a>
-    </form>
-    <a href="dashboard.html">Dashboard</a>
+<body class="login">
+    <main>
+        <div class="orbit" aria-hidden="true">
+            <div class="ring ring-1"></div>
+            <div class="ring ring-2"></div>
+            <div class="ring ring-3"></div>
+            <div class="orbit-dot" style="--a: 215deg; --r: 34cqw"></div>
+        </div>
+        <div class="login-panel">
+            <h1>MiniCRM</h1>
+            <p class="lead">Sign in to your account</p>
+            <form method="post">
+                <div class="field">
+                    <label for="email">Your email</label>
+                    <input type="email" id="email" name="email" required autocomplete="email" placeholder="example@gmail.com">
+                </div>
+                <div class="field">
+                    <label for="password">Your password</label>
+                    <input type="password" id="password" name="password" required autocomplete="current-password">
+                </div>
+                <div class="login-options">
+                    <label for="remember"><input type="checkbox" name="remember" id="remember"> Remember me</label>
+                    <a href="#">Forgot password?</a>
+                </div>
+                <button class="button-primary" type="submit">Log in</button>
+            </form>
+            <a class="login-skip" href="dashboard.html">Open the dashboard</a>
+        </div>
+    </main>
+    <script src="login.js"></script>
 </body>
 </html>

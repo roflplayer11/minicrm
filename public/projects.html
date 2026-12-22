@@ -1,64 +1,76 @@
 <!DOCTYPE html>
-<html lang="en" xmlns="http://www.w3.org/1999/html">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
-    <title>Projects</title>
+    <title>Projects · MiniCRM</title>
 </head>
 <body>
-<header>
-    <h1>MiniCRM</h1>
-    <nav>
-        <ul>
-            <li><a href="dashboard.html">Dashboard</a></li>
-            <li><a href="clients.html">Clients</a></li>
-            <li><a href="projects.html" aria-current="page">Projects</a></li>
-            <li><a href="tasks.html">Tasks</a></li>
-        </ul>
-    </nav>
-</header>
-<main>
-    <section>
-        <h3>Active</h3>
-        <ul class="project-list">
-            <li>
-                <details>
-                    <summary>
-                    <span>CRM Integration</span>
-                    <span>Anna Lee · due 20.11</span>
-                    <progress value="2" max="3" aria-label="CRM Integration: 2 of 3 tasks">2/3</progress>
-                </summary>
-                <ul>
-                    <li>Create a CRM</li>
-                    <li>Connect the CRM</li>
-                    <li>Send the result</li>
-                </ul>
-                </details>
-                <details>
-                    <summary>
-                        <span>Website Redesign</span>
-                        <span>Kira · due 11.11</span>
-                        <progress value="5" max="5" aria-label="Website Redesign: 5 of 5 tasks">5/5</progress>
-                    </summary>
-                    <ul>
-                        <li>Redesign Button</li>
-                        <li>Create a new section with food</li>
-                        <li>Review CSS</li>
-                        <li>Check if all works</li>
-                        <li>Send the result</li>
-                    </ul>
-                </details>
-            </li>
-        </ul>
-    </section>
-    <details>
-        <summary>Completed (1)</summary>
-        <ul class="project-list">Online Store</ul>
-    </details>
-</main>
-<footer>
-    <p>© 2026 MiniCRM</p>
-</footer>
+    <header>
+        <a class="brand" href="dashboard.html">MiniCRM</a>
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="clients.html">Clients</a></li>
+                <li><a href="projects.html" aria-current="page">Projects</a></li>
+                <li><a href="tasks.html">Tasks</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Projects</h1>
+        <section class="projects">
+            <h2>Active</h2>
+            <ul class="project-list">
+                <li>
+                    <details class="project">
+                        <summary>
+                            <span>
+                                <span class="project-name">CRM Integration</span>
+                                <span class="project-meta">Anna Lee · due 20.11</span>
+                            </span>
+                            <progress value="2" max="3" style="--max: 3" aria-label="CRM Integration: 2 of 3 tasks">2/3</progress>
+                            <span class="project-count" aria-hidden="true">2/3</span>
+                        </summary>
+                        <ul class="project-tasks">
+                            <li>Create a CRM</li>
+                            <li>Connect the CRM</li>
+                            <li>Send the result</li>
+                        </ul>
+                    </details>
+                </li>
+                <li>
+                    <details class="project">
+                        <summary>
+                            <span>
+                                <span class="project-name">Website Redesign</span>
+                                <span class="project-meta">Kira · due 11.11</span>
+                            </span>
+                            <progress value="5" max="5" style="--max: 5" aria-label="Website Redesign: 5 of 5 tasks">5/5</progress>
+                            <span class="project-count" aria-hidden="true">5/5</span>
+                        </summary>
+                        <ul class="project-tasks">
+                            <li>Redesign Button</li>
+                            <li>Create a new section with food</li>
+                            <li>Review CSS</li>
+                            <li>Check if all works</li>
+                            <li>Send the result</li>
+                        </ul>
+                    </details>
+                </li>
+            </ul>
+        </section>
+        <details class="completed">
+            <summary>Completed (1)</summary>
+            <ul class="project-list">
+                <li>Online Store</li>
+            </ul>
+        </details>
+    </main>
+    <footer>
+        <p>© 2026 MiniCRM</p>
+    </footer>
 </body>
 </html>
