@@ -74,10 +74,13 @@ docs/                Screenshots for this README
 
 - [x] Node.js + Express server
 - [x] Projects page (layout)
+- [x] Redesign: client orbit, floating dock, light and dark themes
 - [ ] Tasks page with real tasks (placeholder for now)
 - [ ] Edit a client
+- [ ] Confirm or undo when deleting a client
 - [ ] Search and filter by status
 - [ ] Dashboard counters calculated from real data (clients done, projects and tasks left)
+- [ ] Show more than 18 active and 18 inactive clients on the orbit
 - [ ] REST API for clients, data in a database (SQL) instead of `localStorage`
 - [ ] Real authentication
 
