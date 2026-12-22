@@ -2,27 +2,31 @@ function saveClients() {
     localStorage.setItem('clients', JSON.stringify(clients));
 }
 
-const DEFAULT_CLIENTS = [
-    {id: 1, name: 'Anna Lee', email: 'anna@example.com', status: 'active'},
-    {id: 2, name: 'Alexander Born', email: 'alexander@example.com', status: 'active'},
-    {id: 3, name: 'Morgan Freeman', email: 'morgan@example.com', status: 'inactive'},
-];
-
-const saved = localStorage.getItem('clients');
-let clients = saved ? JSON.parse(saved) : DEFAULT_CLIENTS;
-
-const STATUS_LABELS = { active: "Active", inactive: "Inactive" };
+let clients = loadClients();
 
 function renderClients() {
     const tbody = document.querySelector('.clients-table tbody');
     tbody.replaceChildren();
+
+    if (clients.length === 0) {
+        const cell = document.createElement('td');
+        cell.colSpan = 4;
+        cell.classList.add('empty');
+        cell.textContent = 'No clients yet. Add the first one with the form.';
+        const row = document.createElement('tr');
+        row.append(cell);
+        tbody.append(row);
+    }
+
     for (const client of clients) {
         const row = document.createElement('tr');
         const nameCell = document.createElement('td');
+        nameCell.classList.add('client-name');
         nameCell.textContent = client.name;
         row.append(nameCell);
 
         const emailCell = document.createElement('td');
+        emailCell.classList.add('client-email');
         emailCell.textContent = client.email;
         row.append(emailCell);
 
@@ -35,7 +39,9 @@ function renderClients() {
 
         const deleteCell = document.createElement('td');
         const deleteButton = document.createElement('button');
+        deleteButton.classList.add('button-quiet');
         deleteButton.textContent = 'Delete';
+        deleteButton.setAttribute('aria-label', `Delete ${client.name}`);
         deleteButton.addEventListener('click', () => {
             clients = clients.filter(item => item.id !== client.id);
             saveClients();

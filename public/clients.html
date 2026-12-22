@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
-    <title>Clients</title>
+    <title>Clients · MiniCRM</title>
 </head>
 <body>
     <header>
-        <h1>MiniCRM</h1>
-        <nav>
+        <a class="brand" href="dashboard.html">MiniCRM</a>
+        <nav aria-label="Main">
             <ul>
                 <li><a href="dashboard.html">Dashboard</a></li>
                 <li><a href="clients.html" aria-current="page">Clients</a></li>
@@ -19,39 +20,48 @@
         </nav>
     </header>
     <main>
-        <section>
-            <h2>Clients</h2>
-        <table class="clients-table">
-            <thead>
-                <tr>
-                    <th>Name</th>
-                    <th>Email</th>
-                    <th>Status</th>
-                    <th>Actions</th>
-                </tr>
-            </thead>
-            <tbody>
+        <h1>Clients</h1>
+        <div class="clients">
+            <table class="clients-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
 
-            </tbody>
-        </table>
-            <h3>Add Client</h3>
-            <form>
-                <label for="client-name">Name</label>
-                    <input type="text" id="client-name" name="name" required>
-                <label for="client-email">Email</label>
-                    <input type="email" id="client-email" name="email" required>
-                <label for="client-status">Status</label>
-                    <select id="client-status" name="status" required>
-                        <option value="active">Active</option>
-                        <option value="inactive">Inactive</option>
-                    </select>
-                    <input type="submit" value="Add Client">
-            </form>
-        </section>
+                </tbody>
+            </table>
+            <section class="add-client">
+                <h2>Add client</h2>
+                <form>
+                    <div class="field">
+                        <label for="client-name">Name</label>
+                        <input type="text" id="client-name" name="name" required>
+                    </div>
+                    <div class="field">
+                        <label for="client-email">Email</label>
+                        <input type="email" id="client-email" name="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="client-status">Status</label>
+                        <select id="client-status" name="status" required>
+                            <option value="active">Active</option>
+                            <option value="inactive">Inactive</option>
+                        </select>
+                    </div>
+                    <button class="button-primary" type="submit">Add client</button>
+                </form>
+            </section>
+        </div>
     </main>
     <footer>
         <p>© 2026 MiniCRM</p>
     </footer>
-<script src="clients.js"></script>
+    <script src="clients-data.js"></script>
+    <script src="clients.js"></script>
 </body>
 </html>

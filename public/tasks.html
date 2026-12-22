@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
-    <title>Tasks</title>
+    <title>Tasks · MiniCRM</title>
 </head>
 <body>
     <header>
-        <h1>MiniCRM</h1>
-        <nav>
+        <a class="brand" href="dashboard.html">MiniCRM</a>
+        <nav aria-label="Main">
             <ul>
                 <li><a href="dashboard.html">Dashboard</a></li>
                 <li><a href="clients.html">Clients</a></li>
@@ -19,9 +20,16 @@
         </nav>
     </header>
     <main>
-        <section>
-            <h2>Tasks</h2>
-            <p>This page is coming soon. For now, project tasks are listed on the <a href="projects.html">Projects</a> page.</p>
+        <section class="coming-soon">
+            <div>
+                <h1>Tasks</h1>
+                <p class="lead">This page is coming soon. For now, project tasks are listed on the <a href="projects.html">Projects</a> page.</p>
+            </div>
+            <div class="orbit" aria-hidden="true">
+                <div class="ring ring-1"></div>
+                <div class="ring ring-2"></div>
+                <div class="ring ring-3"></div>
+            </div>
         </section>
     </main>
     <footer>
